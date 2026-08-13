@@ -9,5 +9,5 @@ The architecture provides **high availability, scalability, security, and automa
 ## 🏠 Architecture
 
 <p align="center">
-  <img src="./diagarm/Screenshot 2026-08-13 160220.png" alt="AWS Three-Tier Architecture Diagram" width="60%">
+  <img src="diagram\Screenshot 2026-08-13 160220.png" alt="AWS Three-Tier Architecture Diagram" width="60%">
 </p>
